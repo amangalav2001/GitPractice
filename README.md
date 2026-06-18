@@ -1,2 +1,0 @@
-# GitPractice
-Just for practice
